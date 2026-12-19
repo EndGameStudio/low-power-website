@@ -1,0 +1,41 @@
+{
+  "updated": "2026-12-19T14:05:04Z",
+  "year_to_date": { "avg_watts": 1.70, "peak_watts": 3.42, "wh": 2953.45 },
+  "month_to_date": { "avg_watts": 1.67, "peak_watts": 2.51, "wh": 732.25 },
+  "week_to_date": { "avg_watts": 1.68, "peak_watts": 2.51, "wh": 211.22 },
+  "last_7_days": [
+    { "start": "2026-12-12T08:00:00Z", "watts": 1.66, "avg_watts": 1.66, "peak_watts": 2.30, "wh": 39.94 },
+    { "start": "2026-12-13T08:00:00Z", "watts": 1.71, "avg_watts": 1.67, "peak_watts": 2.14, "wh": 40.01 },
+    { "start": "2026-12-14T08:00:00Z", "watts": 1.66, "avg_watts": 1.67, "peak_watts": 2.51, "wh": 40.18 },
+    { "start": "2026-12-15T08:00:00Z", "watts": 1.66, "avg_watts": 1.68, "peak_watts": 2.51, "wh": 40.23 },
+    { "start": "2026-12-16T08:00:00Z", "watts": 1.66, "avg_watts": 1.67, "peak_watts": 2.25, "wh": 40.17 },
+    { "start": "2026-12-17T08:00:00Z", "watts": 1.66, "avg_watts": 1.68, "peak_watts": 2.14, "wh": 40.21 },
+    { "start": "2026-12-18T08:00:00Z", "watts": 1.66, "avg_watts": 1.68, "peak_watts": 2.19, "wh": 40.25 }
+  ],
+  "last_24_hours": [
+    { "start": "2026-12-18T14:00:00Z", "watts": 2.19, "avg_watts": 1.68, "peak_watts": 2.19, "wh": 1.67 },
+    { "start": "2026-12-18T15:00:00Z", "watts": 1.66, "avg_watts": 1.68, "peak_watts": 2.03, "wh": 1.68 },
+    { "start": "2026-12-18T16:00:00Z", "watts": 1.66, "avg_watts": 1.67, "peak_watts": 1.71, "wh": 1.67 },
+    { "start": "2026-12-18T17:00:00Z", "watts": 1.66, "avg_watts": 1.67, "peak_watts": 1.71, "wh": 1.67 },
+    { "start": "2026-12-18T18:00:00Z", "watts": 1.71, "avg_watts": 1.67, "peak_watts": 1.71, "wh": 1.67 },
+    { "start": "2026-12-18T19:00:00Z", "watts": 1.66, "avg_watts": 1.68, "peak_watts": 2.09, "wh": 1.68 },
+    { "start": "2026-12-18T20:00:00Z", "watts": 1.66, "avg_watts": 1.68, "peak_watts": 1.71, "wh": 1.68 },
+    { "start": "2026-12-18T21:00:00Z", "watts": 1.66, "avg_watts": 1.68, "peak_watts": 1.87, "wh": 1.68 },
+    { "start": "2026-12-18T22:00:00Z", "watts": 1.66, "avg_watts": 1.70, "peak_watts": 2.14, "wh": 1.70 },
+    { "start": "2026-12-18T23:00:00Z", "watts": 1.66, "avg_watts": 1.68, "peak_watts": 1.77, "wh": 1.68 },
+    { "start": "2026-12-19T00:00:00Z", "watts": 1.66, "avg_watts": 1.68, "peak_watts": 1.71, "wh": 1.68 },
+    { "start": "2026-12-19T01:00:00Z", "watts": 1.71, "avg_watts": 1.68, "peak_watts": 1.71, "wh": 1.68 },
+    { "start": "2026-12-19T02:00:00Z", "watts": 1.71, "avg_watts": 1.67, "peak_watts": 1.71, "wh": 1.67 },
+    { "start": "2026-12-19T03:00:00Z", "watts": 1.71, "avg_watts": 1.67, "peak_watts": 1.71, "wh": 1.67 },
+    { "start": "2026-12-19T04:00:00Z", "watts": 1.71, "avg_watts": 1.68, "peak_watts": 1.71, "wh": 1.68 },
+    { "start": "2026-12-19T05:00:00Z", "watts": 1.66, "avg_watts": 1.67, "peak_watts": 1.71, "wh": 1.67 },
+    { "start": "2026-12-19T06:00:00Z", "watts": 1.66, "avg_watts": 1.68, "peak_watts": 1.71, "wh": 1.68 },
+    { "start": "2026-12-19T07:00:00Z", "watts": 1.66, "avg_watts": 1.68, "peak_watts": 1.71, "wh": 1.68 },
+    { "start": "2026-12-19T08:00:00Z", "watts": 1.71, "avg_watts": 1.68, "peak_watts": 1.71, "wh": 1.68 },
+    { "start": "2026-12-19T09:00:00Z", "watts": 1.66, "avg_watts": 1.67, "peak_watts": 1.71, "wh": 1.67 },
+    { "start": "2026-12-19T10:00:00Z", "watts": 1.71, "avg_watts": 1.68, "peak_watts": 1.71, "wh": 1.68 },
+    { "start": "2026-12-19T11:00:00Z", "watts": 1.66, "avg_watts": 1.68, "peak_watts": 1.71, "wh": 1.68 },
+    { "start": "2026-12-19T12:00:00Z", "watts": 1.71, "avg_watts": 1.68, "peak_watts": 1.77, "wh": 1.68 },
+    { "start": "2026-12-19T13:00:00Z", "watts": 1.71, "avg_watts": 1.68, "peak_watts": 2.09, "wh": 1.68 }
+  ]
+}
